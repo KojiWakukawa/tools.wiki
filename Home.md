@@ -2,7 +2,7 @@
 ***
 
 
-`
+```
 #!/bin/bash
 
 if [ -n "$SESSION" ];then
@@ -32,4 +32,4 @@ byobu set-window-option synchronize-panes on
 
 ### attach session
 byobu attach-session -t $session
-`
+```
