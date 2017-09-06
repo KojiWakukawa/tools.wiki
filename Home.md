@@ -1,7 +1,7 @@
 # Byobuを利用して複数ホストにSSHするbashスクリプト
 
 
-```
+```bash
 #!/bin/bash
 
 if [ -n "$SESSION" ];then
