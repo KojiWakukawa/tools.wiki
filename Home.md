@@ -1,4 +1,4 @@
-# Byobuを利用して複数ホストにSSHするbashスクリプト
+# **Byobuを利用して複数ホストにSSHするbashスクリプト**
 
 
 ```bash
@@ -28,7 +28,7 @@ byobu select-pane -t 0
 
 ### synchronize-panes on
 byobu set-window-option synchronize-panes on
-
+synchronize-panes onbyobu set-window-option synchronize-panes onbyobu set-window-option synchronize-panes on
 ### attach session
 byobu attach-session -t $session
 ```
